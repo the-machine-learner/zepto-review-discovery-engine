@@ -1,7 +1,7 @@
 {
-  "run_timestamp": "2026-11-30T18:50:53.307841+00:00",
+  "run_timestamp": "2026-12-07T18:55:18.603434+00:00",
   "sample_size": 450,
-  "total_corpus_size": 26087,
+  "total_corpus_size": 26538,
   "themes": [
     {
       "theme_id": "g1_missing_categories",
@@ -68,11 +68,11 @@
         "reddit_post_1xlpsmm",
         "reddit_post_1xot444",
         "572c7f1a-b0b7-4e69-89b7-d3b93a305189",
+        "84739dd8-d79d-4cb2-8ce7-7254049496eb",
         "128b94c9-8d10-4150-9356-073535929cc6",
         "2d513bec-a122-4e9b-b9dc-6a97873f1d30",
         "629f927b-8cfe-4794-b9e1-b3c4c6438208",
-        "35a801bd-ab54-430c-9443-3f35588f769f",
-        "6980a063-976e-44c4-a804-a795ec684875"
+        "35a801bd-ab54-430c-9443-3f35588f769f"
       ],
       "quotes": [
         {
@@ -89,7 +89,7 @@
         }
       ],
       "review_count": 84,
-      "avg_rating": 1.85
+      "avg_rating": 1.9
     },
     {
       "theme_id": "g3_item_details_expiry",
@@ -101,6 +101,7 @@
         "327afa57-4340-4d92-97c1-bd0b8f360941",
         "1b6c5c5f-4dab-4d48-bdd5-8015c55d4240",
         "35473edd-55a0-48d5-9d6c-982bc619df19",
+        "61f248ea-8c88-4df9-abcd-51569768fbb6",
         "reddit_post_1ucyh0w",
         "reddit_post_1ucygom",
         "reddit_post_1ucyd3n",
@@ -115,8 +116,7 @@
         "54fb3397-0ec8-4294-b425-4f8b72e30888",
         "b2189284-1baf-4c8f-9088-35e466b5873e",
         "0555fd2d-ff12-4dc1-9491-97943e20e5e9",
-        "2a7e9b26-eb14-4ed7-b82e-e812dae053b4",
-        "0a41ac39-43b4-4593-bd3b-3867f11afbca"
+        "2a7e9b26-eb14-4ed7-b82e-e812dae053b4"
       ],
       "quotes": [
         {
@@ -189,7 +189,7 @@
         "327afa57-4340-4d92-97c1-bd0b8f360941",
         "1b6c5c5f-4dab-4d48-bdd5-8015c55d4240",
         "35473edd-55a0-48d5-9d6c-982bc619df19",
-        "d306f4b0-a5e5-4c07-9723-776ff3c92a36"
+        "61f248ea-8c88-4df9-abcd-51569768fbb6"
       ]
     },
     {
