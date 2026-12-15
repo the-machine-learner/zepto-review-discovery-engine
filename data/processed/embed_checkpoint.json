@@ -1,12 +1,12 @@
 {
-  "skipped_unchanged": 26068,
-  "total_input": 26538,
-  "pending_embed": 470,
+  "skipped_unchanged": 26528,
+  "total_input": 26992,
+  "pending_embed": 464,
   "embedding_backend": "local",
   "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
-  "collection_count_before": 26144,
-  "newly_embedded": 470,
+  "collection_count_before": 26595,
+  "newly_embedded": 464,
   "embed_batches": 4,
-  "collection_count_after": 26595,
-  "duration_seconds": 7.0
+  "collection_count_after": 27049,
+  "duration_seconds": 6.6
 }

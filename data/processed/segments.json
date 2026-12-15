@@ -2184,14 +2184,6 @@
     "confidence": "heuristic"
   },
   {
-    "review_id": "b752b7ce-83b1-4a53-b481-dda1c90e245b",
-    "rating_tier": "negative",
-    "app_version": "",
-    "inferred_segment": "general_shopper_negative",
-    "inferred": true,
-    "confidence": "heuristic"
-  },
-  {
     "review_id": "e7b9aa80-212c-4352-b89a-e9a0398a5c55",
     "rating_tier": "negative",
     "app_version": "26.2.5",
@@ -35056,14 +35048,6 @@
     "confidence": "heuristic"
   },
   {
-    "review_id": "7d65dabb-ac80-4c9e-9e77-8c0fc66002cb",
-    "rating_tier": "negative",
-    "app_version": "26.4.3",
-    "inferred_segment": "habitual_trust_and_awareness_hesitant",
-    "inferred": true,
-    "confidence": "heuristic"
-  },
-  {
     "review_id": "1ce229b2-32d6-43c8-a207-316f72523c74",
     "rating_tier": "negative",
     "app_version": "26.4.4",
@@ -47276,14 +47260,6 @@
     "rating_tier": "negative",
     "app_version": "",
     "inferred_segment": "habitual_trust_and_awareness_hesitant",
-    "inferred": true,
-    "confidence": "heuristic"
-  },
-  {
-    "review_id": "9e92691d-c17e-4e6a-bb54-9f2376c20813",
-    "rating_tier": "negative",
-    "app_version": "26.4.7",
-    "inferred_segment": "general_shopper_negative",
     "inferred": true,
     "confidence": "heuristic"
   },
@@ -73244,14 +73220,6 @@
     "rating_tier": "positive",
     "app_version": "26.5.4",
     "inferred_segment": "household_replenisher",
-    "inferred": true,
-    "confidence": "heuristic"
-  },
-  {
-    "review_id": "9bb697ea-b459-4f03-bc3c-3c59d70f9c1c",
-    "rating_tier": "positive",
-    "app_version": "26.5.3",
-    "inferred_segment": "impulse_snaker_night_owl",
     "inferred": true,
     "confidence": "heuristic"
   },
@@ -170080,14 +170048,6 @@
     "confidence": "heuristic"
   },
   {
-    "review_id": "0440b639-7ad7-433d-99ad-c2945c6ab37b",
-    "rating_tier": "negative",
-    "app_version": "26.9.3",
-    "inferred_segment": "general_shopper_negative",
-    "inferred": true,
-    "confidence": "heuristic"
-  },
-  {
     "review_id": "a80b2e2f-8614-4d9d-ac80-c4da27ced845",
     "rating_tier": "negative",
     "app_version": "26.9.3",
@@ -187624,14 +187584,6 @@
     "confidence": "heuristic"
   },
   {
-    "review_id": "42f7ac78-8beb-4912-b3a4-0a839eab7057",
-    "rating_tier": "negative",
-    "app_version": "26.10.2",
-    "inferred_segment": "general_shopper_negative",
-    "inferred": true,
-    "confidence": "heuristic"
-  },
-  {
     "review_id": "7ef041d0-6b3d-43ab-bc9f-4cee6e6d9623",
     "rating_tier": "positive",
     "app_version": "26.10.2",
@@ -196424,14 +196376,6 @@
     "confidence": "heuristic"
   },
   {
-    "review_id": "814a662f-f227-414c-a6bb-8c3ffad63f8d",
-    "rating_tier": "negative",
-    "app_version": "26.10.4",
-    "inferred_segment": "hesitant_multi_platformer",
-    "inferred": true,
-    "confidence": "heuristic"
-  },
-  {
     "review_id": "cb3b5eca-34fa-4f80-b8c0-def25aaa9baa",
     "rating_tier": "negative",
     "app_version": "26.10.4",
@@ -200281,14 +200225,6 @@
   },
   {
     "review_id": "4f8527cd-9fab-4de9-a556-90727c59cb33",
-    "rating_tier": "negative",
-    "app_version": "26.10.4",
-    "inferred_segment": "general_shopper_negative",
-    "inferred": true,
-    "confidence": "heuristic"
-  },
-  {
-    "review_id": "9e759642-c637-488c-8a76-0bfda069955f",
     "rating_tier": "negative",
     "app_version": "26.10.4",
     "inferred_segment": "general_shopper_negative",
@@ -207368,14 +207304,6 @@
     "confidence": "heuristic"
   },
   {
-    "review_id": "20886adc-e9e7-4990-8851-4e1ee4389ab1",
-    "rating_tier": "positive",
-    "app_version": "26.11.2",
-    "inferred_segment": "general_shopper_positive",
-    "inferred": true,
-    "confidence": "heuristic"
-  },
-  {
     "review_id": "96df948b-6f25-4e8c-832d-c591813af63d",
     "rating_tier": "negative",
     "app_version": "26.11.2",
@@ -209424,14 +209352,6 @@
     "confidence": "heuristic"
   },
   {
-    "review_id": "3ed437c9-8a07-4cae-af54-40f0d770b2a6",
-    "rating_tier": "positive",
-    "app_version": "26.11.4",
-    "inferred_segment": "general_shopper_positive",
-    "inferred": true,
-    "confidence": "heuristic"
-  },
-  {
     "review_id": "1f254972-3a0b-4a43-ae4b-aca0f7d54926",
     "rating_tier": "negative",
     "app_version": "26.11.4",
@@ -211152,6 +211072,14 @@
     "confidence": "heuristic"
   },
   {
+    "review_id": "660f5b72-829b-416a-b94d-4578fd5da272",
+    "rating_tier": "positive",
+    "app_version": "26.11.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
     "review_id": "1fde4c8d-9fd7-43b8-9a5c-f3d5169e0060",
     "rating_tier": "negative",
     "app_version": "26.11.4",
@@ -211444,14 +211372,6 @@
     "rating_tier": "negative",
     "app_version": "26.11.4",
     "inferred_segment": "household_replenisher",
-    "inferred": true,
-    "confidence": "heuristic"
-  },
-  {
-    "review_id": "932cb93c-6cb9-44e2-b031-994108a75666",
-    "rating_tier": "negative",
-    "app_version": "26.11.4",
-    "inferred_segment": "general_shopper_negative",
     "inferred": true,
     "confidence": "heuristic"
   },
@@ -211800,14 +211720,6 @@
     "confidence": "heuristic"
   },
   {
-    "review_id": "492a467c-e763-47a7-aa86-f60f97643b33",
-    "rating_tier": "negative",
-    "app_version": "26.12.1",
-    "inferred_segment": "general_shopper_negative",
-    "inferred": true,
-    "confidence": "heuristic"
-  },
-  {
     "review_id": "3c207aa5-c3c9-4581-9cb4-78760160484a",
     "rating_tier": "negative",
     "app_version": "26.11.4",
@@ -211860,14 +211772,6 @@
     "rating_tier": "positive",
     "app_version": "26.11.4",
     "inferred_segment": "emergency_sos_shopper",
-    "inferred": true,
-    "confidence": "heuristic"
-  },
-  {
-    "review_id": "17bdd88b-39d9-4900-9384-755cfc71a5e9",
-    "rating_tier": "negative",
-    "app_version": "26.11.4",
-    "inferred_segment": "general_shopper_negative",
     "inferred": true,
     "confidence": "heuristic"
   },
@@ -211996,14 +211900,6 @@
     "rating_tier": "negative",
     "app_version": "26.12.1",
     "inferred_segment": "impulse_snaker_night_owl",
-    "inferred": true,
-    "confidence": "heuristic"
-  },
-  {
-    "review_id": "73d2614c-eda1-424e-915f-2380b794a3b3",
-    "rating_tier": "negative",
-    "app_version": "26.11.4",
-    "inferred_segment": "premium_gourmet_shopper",
     "inferred": true,
     "confidence": "heuristic"
   },
@@ -212204,6 +212100,3742 @@
     "rating_tier": "positive",
     "app_version": "26.10.4",
     "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "0dc83d76-7d43-4979-a239-f006e14f1319",
+    "rating_tier": "positive",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "dc13f7fa-10d7-432f-8ac4-08e0ff71fbcb",
+    "rating_tier": "positive",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "55df0bed-ed52-46a3-85a2-597e12f2438d",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "0e8066ae-c353-40f1-b034-63c1b9c159bd",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "814a662f-f227-414c-a6bb-8c3ffad63f8d",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "492a467c-e763-47a7-aa86-f60f97643b33",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "1ed1193b-1a9b-4355-99a4-7ddcfa2c861d",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "e6c133a5-17bb-4df5-83b6-66667a98eec9",
+    "rating_tier": "positive",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "94c1f2d1-b802-49fe-8ac8-4c70d1dd2eb1",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "a02ef2c3-075c-4a52-a12b-fd8fff0eeec4",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "b4f762ac-7d35-4c83-b174-00e910b94a52",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "premium_gourmet_shopper",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "d20e7f5e-fa30-478d-859f-3658abe8a88d",
+    "rating_tier": "positive",
+    "app_version": "26.11.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "b7d2fb60-801b-4223-87d3-beef0e02db2e",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "386a2ed4-58bb-4368-8872-81d40c7421d7",
+    "rating_tier": "positive",
+    "app_version": "26.12.1",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "553740e5-568e-40f3-b147-df305fc36689",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "26722671-7616-44ab-a458-42e0bd145034",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "74dec602-1cfa-4ada-8a06-28eb2eedf2b9",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "6c999daf-d527-4aca-b889-a828f06c64b4",
+    "rating_tier": "negative",
+    "app_version": "26.11.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "f8ed7ae8-e3aa-4cc5-9db2-0f38913ab2ec",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "a8e04458-6215-46d0-a2f9-307d218f58ad",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "03e9353b-f3c7-4524-8b40-358ccd9da402",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "d75a934d-7a13-4407-84a4-10a6e8b1267d",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "4a6f0b39-87fc-4916-8c53-a531b801d4b0",
+    "rating_tier": "negative",
+    "app_version": "26.11.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "7ea02959-074c-470c-bdfc-3b65dbc3d927",
+    "rating_tier": "positive",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "67c49df3-c623-48af-8805-e13d6427b36b",
+    "rating_tier": "positive",
+    "app_version": "26.11.1",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "c582d164-720a-4bd3-a271-b683c304258c",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "1d5d7aa7-6080-4959-82d5-0239105cd911",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "0db9b647-30d2-4186-bf6e-8f193e9f5966",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "55d97e9f-e56e-40b3-9e74-999a03224f83",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "6040b2a2-8976-4e9b-b8b7-ef2cd7eccdba",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "60cdc41b-f6b7-4b3b-9d33-43f2f1415217",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "29a030e1-5d65-4ae4-a684-362d9b4a937c",
+    "rating_tier": "neutral",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_neutral",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "4c9cdbdd-e8e9-4c0d-8947-67cb4b04b20c",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "88742264-5cc6-4158-b1cb-59d9df400879",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "161c92db-2866-4994-bee5-90d80c5e8d74",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "c9608ac7-b993-46e9-9f58-8f8d41f39170",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "f6d69828-cb6e-444f-973d-d2b5378de760",
+    "rating_tier": "neutral",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_neutral",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "682dec37-1ab6-4afd-a983-4dbb38d1fad4",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "4ee100ca-a037-4726-b45c-4441af8cb48e",
+    "rating_tier": "neutral",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_neutral",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "4be12d07-b26e-4578-a05e-6fcc0bfb853f",
+    "rating_tier": "negative",
+    "app_version": "26.1.3",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "affd228a-8533-4e54-93da-a63ea1145833",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "1e9f980f-01e0-4fcd-bc49-a1dde3692552",
+    "rating_tier": "positive",
+    "app_version": "26.11.4",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "d0551e9c-92b6-45d8-aba8-4f2250feaed3",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "dd3f937e-1dae-4616-8b19-357d6e2af323",
+    "rating_tier": "negative",
+    "app_version": "26.11.1",
+    "inferred_segment": "impulse_snaker_night_owl",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "cbccd8b4-3ac5-4c01-9c99-c78e90c4684a",
+    "rating_tier": "negative",
+    "app_version": "26.10.1",
+    "inferred_segment": "impulse_snaker_night_owl",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "306b4c77-7fb3-4761-af5a-d0e574195967",
+    "rating_tier": "negative",
+    "app_version": "24.7.6",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "29f2d081-5ba0-433d-8fe3-e0eea4637764",
+    "rating_tier": "neutral",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_neutral",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "17e7f1b4-2ca7-4679-ae9d-ef7a39642d5d",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "c7e36618-db96-4c0f-a7e5-0bbe59f7efb9",
+    "rating_tier": "negative",
+    "app_version": "26.11.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "8e48f64e-c973-495c-b696-827bd258a5c8",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "4122a8f5-beee-4013-ab1d-98a26ee97056",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "b53c7728-fd82-4a8e-a6bf-fb1c9c99c271",
+    "rating_tier": "negative",
+    "app_version": "26.8.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "c13ca3fb-ceda-466a-a7a1-eedd98528bd1",
+    "rating_tier": "negative",
+    "app_version": "26.11.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "33ebf90e-abf9-4e72-83ba-3e649ac58f62",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "41548f71-f529-4c19-82a4-008fbfc578bd",
+    "rating_tier": "positive",
+    "app_version": "26.11.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "88a04e78-ce89-4787-8dec-1503ece47093",
+    "rating_tier": "positive",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "7bb66e1c-2e9d-40c9-8c69-3c14410274f9",
+    "rating_tier": "positive",
+    "app_version": "26.11.1",
+    "inferred_segment": "impulse_snaker_night_owl",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "bee2b093-31f7-4939-b5b9-08fe24016c17",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "a8dc980d-62fe-4637-b9ae-e466ef0c1cab",
+    "rating_tier": "negative",
+    "app_version": "26.11.2",
+    "inferred_segment": "impulse_snaker_night_owl",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "0230a0a7-88f9-4001-b46f-8c0fdaa95caf",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "811a99c8-cd75-4c86-9e62-b0d457e299ac",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "84a41668-be0c-4ad4-bbfb-061d6bc35de3",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "7cf4adaf-4146-4ff5-a6e7-8cf40d98f85a",
+    "rating_tier": "negative",
+    "app_version": "26.11.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "18c1d94a-0c5e-431f-b1cd-e5761792b59e",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "7cac99cd-9470-4b96-a96f-753439b9062f",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "b5f6e70f-3291-4c24-9744-3f230dd0b3f7",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "b371a9d9-667d-4577-b496-ed2979e8a24f",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "35270218-6853-400e-8cc5-b77e67472097",
+    "rating_tier": "positive",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "b752b7ce-83b1-4a53-b481-dda1c90e245b",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "20886adc-e9e7-4990-8851-4e1ee4389ab1",
+    "rating_tier": "negative",
+    "app_version": "26.11.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "932cb93c-6cb9-44e2-b031-994108a75666",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "5c465979-cac6-4e04-b7c7-b88e361869f9",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "dc8cb21b-b0b3-425d-b598-d71baf1e87c6",
+    "rating_tier": "positive",
+    "app_version": "26.11.4",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "9dc8f2d3-01d9-4094-982c-29753923a865",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "d847a167-9fa4-4c90-ab70-3ba622447111",
+    "rating_tier": "positive",
+    "app_version": "26.11.4",
+    "inferred_segment": "impulse_snaker_night_owl",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "3e4dd9ab-3eca-4b2c-80a6-14fcc61dd4b6",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "af462e81-3489-4bd6-8946-df5e57257d72",
+    "rating_tier": "positive",
+    "app_version": "26.11.4",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "c856011c-01bd-45a3-9d1c-7ec7361621ee",
+    "rating_tier": "positive",
+    "app_version": "26.11.1",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "0a682692-dc01-46c8-adec-d1782d66ecd6",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "9d79baca-0ff0-4bde-9ac7-0314b9290d52",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "4e6b80aa-acb7-4b5d-817e-7849315e2d60",
+    "rating_tier": "positive",
+    "app_version": "26.10.4",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "22db016d-2bda-4e56-b7a5-79450fd79d4a",
+    "rating_tier": "positive",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "42f47e59-684c-44b5-b8ba-0392e80d71f6",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "d5413112-66b9-46eb-bd75-aadb553ab716",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "d96ba16a-0b33-4bb8-bfa3-18b318a26d7c",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "134a2343-e873-4947-b18b-3e7cf0b8c96f",
+    "rating_tier": "positive",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "4a2862e7-eb77-4b06-91c9-3489948efbf6",
+    "rating_tier": "negative",
+    "app_version": "26.11.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "80bc132a-1fc8-4581-b0a1-ccdbf8cc2a7c",
+    "rating_tier": "negative",
+    "app_version": "26.7.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "08d17aa5-311b-4549-86a9-fa1a46b8e786",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "d0ef3647-2cda-424f-b22a-7bb0051f0bdd",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "517b6302-0dcf-42fa-a977-bd1e38d2b00d",
+    "rating_tier": "positive",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "6b5ee78d-ff49-4a47-9ca4-a24468736472",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "440f1c50-69f9-465c-af31-ab28cef88c3a",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "007ac064-919c-452e-a262-236e480f0885",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "d0dac545-78b5-4d0d-8a60-d9c1b6ae96a5",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "5f81395a-175f-46a9-b78f-6d99e559a103",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "a927e75a-cacf-4d9f-a74c-d137fcf18fc0",
+    "rating_tier": "negative",
+    "app_version": "26.10.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "fd1754bb-4ce7-4eb9-98cc-f0fdb14d94f2",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "9d748522-1a79-4873-9e78-31d6ad472bd6",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "emergency_sos_shopper",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "9d1fcd6a-6714-4e6f-b705-6082e54dda07",
+    "rating_tier": "positive",
+    "app_version": "26.11.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "0d835383-2c38-4f86-94ea-edd88c0505fe",
+    "rating_tier": "positive",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "306d9cc4-fc88-4152-82c9-7db89355faea",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "7c5a7ad3-16b3-4b78-8d51-3f8ce50d1ef9",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "premium_gourmet_shopper",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "af310192-a9dc-4530-acf4-b47cbfea24f8",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "06e10c03-b723-4356-a09b-4f0d29679881",
+    "rating_tier": "positive",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "8c1df5b6-2dd9-492c-8d47-eb0deb0bf47e",
+    "rating_tier": "positive",
+    "app_version": "26.11.2",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "8bee58ec-6feb-43c0-8774-eb44a1176d71",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "6eaa2372-ab54-4d8e-9859-2abc04f455da",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "3095836a-1f63-4405-a808-1ab5912986e8",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "6f0eaa94-cbc6-4cc4-9e24-78eb4e1cefdb",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "4db469b4-9c03-415f-b3bf-7ac6d41a9444",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "812bf2b7-26e9-4947-8fb2-98f9595b6084",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "premium_gourmet_shopper",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "5b23e60e-f036-42ee-8d17-64955bf12b95",
+    "rating_tier": "negative",
+    "app_version": "26.11.2",
+    "inferred_segment": "impulse_snaker_night_owl",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "105400d0-52a3-429c-8250-b58ad88afc72",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "9bd4e987-2d9d-422a-9fc6-821d57308c68",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "4838d0ec-bfcb-413b-80ca-d089879c765c",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "b8067b33-8af2-4b95-87b4-152ba8ea662b",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "050e5f25-9ae0-473c-9fe5-b93474c790f3",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "7aabe834-ffa2-4cef-8427-c854eb43a0d6",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "541937b8-4428-4334-a23b-00488d49da02",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "16163e21-dd81-4b11-a59c-0697d0dfe2b9",
+    "rating_tier": "negative",
+    "app_version": "25.8.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "34de41ea-ce7d-44b1-ae92-d1e9be476b15",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "7d78f6a2-47a5-4d36-87ed-9bf7e550cdce",
+    "rating_tier": "positive",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "442bbef7-dddc-441b-ac59-f1cd41017eda",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "773c63ca-fad9-44b7-91f3-f6543b1d6c11",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "59b10799-859d-4ffb-8391-253e0f48e24e",
+    "rating_tier": "neutral",
+    "app_version": "26.12.1",
+    "inferred_segment": "impulse_snaker_night_owl",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "bbe98214-8a49-4bb9-9b14-f5f396e15f1a",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "impulse_snaker_night_owl",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "8a83eabd-6de8-4ed5-adbf-c31a5b86cb3f",
+    "rating_tier": "neutral",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_neutral",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "9b77a1ca-c0fe-4a9c-a335-8974341baf6f",
+    "rating_tier": "positive",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "d0067c90-8f8b-4983-b78f-c6c0401a67fd",
+    "rating_tier": "negative",
+    "app_version": "26.8.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "d50ca3bb-6044-461e-8e06-1d7d09a14016",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "0440b639-7ad7-433d-99ad-c2945c6ab37b",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "3ed437c9-8a07-4cae-af54-40f0d770b2a6",
+    "rating_tier": "positive",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "5d54ce5c-b776-4faa-afc9-b34d049da90c",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "e7448e34-3cf3-4a82-a577-a13e0323d242",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "04d9aa48-e6c2-4446-8faf-1ee1dd544eda",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "52ce0401-6f3e-4dc0-a3c8-80bfa3273f0a",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "c2d975a2-99b5-416b-8258-f4c004998400",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "fe0c24f8-18f3-4317-820a-bb4b3933e376",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "d89d9c48-7f47-4c41-a26c-44b607ae447b",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "c42b0b5e-48e6-4633-9c3b-62ab6d0303b7",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "61c8f2ba-700e-44a6-8692-a7f34c74642a",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "b533755c-0518-4c81-9b4a-bd1431327f5a",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "4836b609-84ed-4116-9eb7-03db4a51384b",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "impulse_snaker_night_owl",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "ff4f21d3-aeb5-4c3b-96ad-4a18b3f98c9e",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "impulse_snaker_night_owl",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "e8518931-5051-42ff-af45-ffbf473122ca",
+    "rating_tier": "positive",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "4a613c25-7118-4e86-ac24-73f61a6e12da",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "a5461b3f-ffa5-49e7-8b7f-9ec419db8b3e",
+    "rating_tier": "neutral",
+    "app_version": "26.11.4",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "71728232-b4bd-476b-bc2a-5f2085af5cc3",
+    "rating_tier": "neutral",
+    "app_version": "26.6.1",
+    "inferred_segment": "general_shopper_neutral",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "03a0c099-b117-4915-8b4e-286dc7c09a62",
+    "rating_tier": "negative",
+    "app_version": "26.10.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "6a995f09-8829-49bf-931a-df0ee6ab57d8",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "6e5c60f6-2677-4fe1-9f6c-af9f7e446724",
+    "rating_tier": "positive",
+    "app_version": "26.11.4",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "0c6b4ad4-b595-42f2-9fc8-6cd0a90e41dd",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "9057c7a0-417e-4ab5-aa7b-9232717ae0a5",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "b32f69e9-4ff0-44cc-a1ee-2984af0bb9a0",
+    "rating_tier": "positive",
+    "app_version": "26.11.4",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "7c40e671-f0f2-4b57-8863-aee08aade579",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "e018af3b-a87b-48d2-aff5-5126704c1e84",
+    "rating_tier": "positive",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "c621e465-a528-4e3a-8d13-b09278b8f96b",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "3b8750c7-cd81-4c3f-9f15-a77d836266b5",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "da0ee09a-e665-4ca6-b2dc-5df0c45ed056",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "d8e24ab4-585c-4e02-bb6d-79895056942e",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "e814766b-6e24-40c3-854d-87befba49afd",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "a87d45cf-b8b8-47d3-92c3-51f276414146",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "df0a938e-fd9a-4ea0-96b5-6855cd472129",
+    "rating_tier": "neutral",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_neutral",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "d45def2d-59b4-4db6-b94d-f4186d570851",
+    "rating_tier": "negative",
+    "app_version": "26.11.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "dccabfa5-c8bd-46fe-ad41-287bec977219",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "aba27743-a6b0-4423-90b5-4f7128941893",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "4d25dea8-da37-46f3-87ba-aa62e3e8fd31",
+    "rating_tier": "neutral",
+    "app_version": "26.12.2",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "d62b8e74-1e3b-40f2-a55e-e52ff392cd56",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "353cee82-40fd-4888-bcd6-e3a2773f4897",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "694ba43d-9ff4-4cef-9c08-c56a1c7f10b9",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "7b967978-a0f6-4e33-b0e5-13b1796b9923",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "2825d51d-b068-4038-9a23-3a1eb3bca418",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "fccac87a-b7fa-4c7c-ad99-7e1a58f70ce1",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "e43d014b-0f72-4fd4-9874-5b643c97743f",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "e44db924-6a68-4cfc-a6df-fd6fecde4d1a",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "423f5927-8106-494e-b4ee-fe8a3ac583fc",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "70192ed2-ea21-4074-99ff-f67125590788",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "43c0b2de-56a3-4131-aca0-c2868537d837",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "ee758b7b-58f9-4097-b674-13f6d2c784d6",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "822ce3f3-f438-40be-8c39-21100ad64018",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "5ad30ab1-d0f7-416e-bee5-89a3b1feb41e",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "aec8245b-925c-4896-963f-06f3c5c70d6c",
+    "rating_tier": "positive",
+    "app_version": "26.10.4",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "dd0dfa33-27a1-4ae6-b988-be07d5de5e7d",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "8909f34d-12de-47ca-8d04-15b1b146d17a",
+    "rating_tier": "positive",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "e563895a-8d6c-47fb-b44a-84b3c2d74475",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "796df5be-cdf9-46b2-adee-b6a712bf2de9",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "3b7f65ab-377f-481e-b2bf-7d191cd07ac0",
+    "rating_tier": "negative",
+    "app_version": "26.11.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "e08c2492-8488-4222-a4d4-3f7c8a474c41",
+    "rating_tier": "neutral",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_neutral",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "639af8b7-6d94-40de-86c3-049fdb8e1ac0",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "12f3cd35-416d-4cef-a96a-403520e3b6e0",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "6b1f17ee-3100-4e65-8ae3-ca527600d789",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "impulse_snaker_night_owl",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "b99ca8a0-b8a7-4753-a061-9550a34b85cc",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "premium_gourmet_shopper",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "ccb5cf06-9300-48ef-8550-d155f881abc7",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "42f7ac78-8beb-4912-b3a4-0a839eab7057",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "73d2614c-eda1-424e-915f-2380b794a3b3",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "premium_gourmet_shopper",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "fcf56054-783a-4b5f-b797-191b27c4aeb3",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "45633764-dcae-40a4-9f18-928f5fb6110d",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "impulse_snaker_night_owl",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "f46c16e6-5e29-4101-a2ba-21724d74710e",
+    "rating_tier": "positive",
+    "app_version": "",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "14a74dae-994c-43a2-a3cf-0802552d404f",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "8806c78b-5147-4254-86d6-ac70ebe3c3d0",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "8a2f71f9-a16f-4f7a-aca7-8ce56db1760e",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "4f901ab5-0283-41aa-be18-c5e437d8ff63",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "c6b52cde-c173-453d-bc14-d9cf7d96fe61",
+    "rating_tier": "positive",
+    "app_version": "26.11.1",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "0785f741-5305-4a38-87a1-6a2d5731ac53",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "70b3b4ab-2f6f-47ce-82a0-0b21dabfa47b",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "5a15913d-6443-48c9-9b91-23c4696e88da",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "d4e89a72-3735-40fe-9182-99b73dd9558d",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "f1a2f7fe-aa60-4bb9-b3d3-bde44460978f",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "27cd9080-3433-4185-903d-414a872983f3",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "a6d48d22-5227-4953-b7a7-2c71f047ffce",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "1cadc456-607d-430f-b22a-031bc3a8dad1",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "aa8c06f2-44d8-4a0a-81c7-b53e0d7e5b50",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "7a26205b-79a2-4eaa-b2c1-4327d6a07f83",
+    "rating_tier": "neutral",
+    "app_version": "26.11.4",
+    "inferred_segment": "impulse_snaker_night_owl",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "9e0ec982-7e9b-4835-8f7e-06cd3c8261c9",
+    "rating_tier": "neutral",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_neutral",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "3ced8f75-fdcf-43ee-aae4-c1a2a63a677e",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "bf7b376c-97a5-4b84-be8a-2f8533fddf7c",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "aa69ae6e-82fc-4b12-8456-656621aa7fac",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "194ad8e4-5894-4441-a4b3-67051c39b706",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "5e38b02f-2e7e-4119-b94c-eaf800bd64ec",
+    "rating_tier": "neutral",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_neutral",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "3d65a08a-c348-431f-86dd-857528330814",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "8b0b8566-d268-481b-9907-c2d3d2b4850d",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "2b5c1fd3-ca24-4be0-891b-e2071d9f67ca",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "b1b9791b-a0e1-43e8-8154-25941dd26cf8",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "70c66701-0794-4764-b507-770b29a14f23",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "9fc81601-d757-46d7-b41e-fc09f6701dfa",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "impulse_snaker_night_owl",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "ad3627b3-95c8-41d0-bdbe-509d509c6510",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "1fac66a7-7b63-42b0-95e8-8ec62f280cc2",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "emergency_sos_shopper",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "03198fe1-a40d-4a59-b07e-83795ac0cefb",
+    "rating_tier": "positive",
+    "app_version": "",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "3d5c4087-1477-44ef-9942-1b23559a779c",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "6c81cf23-5825-434d-9aea-4263fdd99d18",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "32e731ff-b41e-4fbd-b594-ea8f9d0aa400",
+    "rating_tier": "positive",
+    "app_version": "26.11.1",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "27292869-d991-4558-bae3-d695d1186cde",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "5718522f-8e53-4e73-8abb-5d68108854ec",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "impulse_snaker_night_owl",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "308f5432-0c6a-4891-aaf8-ce672d6f4c75",
+    "rating_tier": "neutral",
+    "app_version": "26.12.2",
+    "inferred_segment": "impulse_snaker_night_owl",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "113f4490-0f48-464b-aacb-143965dcab01",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "7e402a97-6e7a-43c5-87c6-a5e96c872e54",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "7a46efe9-28aa-4193-bcd5-de2d50a69595",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "66a82282-82a7-4d43-84d9-5c3b56171a36",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "3472bf02-e5db-4160-be72-ce447e0f27e2",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "f1b00866-c359-4d0a-ad26-e0aa9aae6aac",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "aece136a-4d44-460b-9b24-a838bd3853f0",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "fd24d302-aaa8-418a-81d8-56e5eb234748",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "2a1f5fc6-5822-4be6-9252-61354d999715",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "6abe638b-ba25-479d-8f11-5d29a89a9202",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "d118a2af-326b-4057-9329-10b53dcbc1f5",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "ebda35f8-63bc-4308-abd4-ead5faa5bdcd",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "2b3371fb-32cb-4a49-86f4-7a8217613d5a",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "impulse_snaker_night_owl",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "173220a4-3f82-493b-9b10-494d3c26c0ae",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "3129ea47-08e2-48a4-8db2-e42f1f1b0166",
+    "rating_tier": "negative",
+    "app_version": "26.10.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "b483fa0b-ff3e-40f3-b13c-c2378768eddb",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "4dfd13ca-994c-4caf-bac8-cb7b7df7a842",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "impulse_snaker_night_owl",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "e5e10881-660c-4182-9d9e-eaef25247046",
+    "rating_tier": "positive",
+    "app_version": "",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "f828d43d-a7ab-494b-8121-b49aca91e04e",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "be6e5f6b-9fac-4e4c-b0eb-2d1b27767ee8",
+    "rating_tier": "positive",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "fd9ea225-1db4-4284-9053-90ac9ad32198",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "9e759642-c637-488c-8a76-0bfda069955f",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "impulse_snaker_night_owl",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "a353b389-00e0-4846-9cfd-2e77580a6f22",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "e588f38e-9e35-486f-981c-82c4a495fb8e",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "25f7a3b5-1078-45d5-85fa-a7a629f55822",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "premium_gourmet_shopper",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "d25c6dba-3ad8-4d78-8ee8-2d74fe6eb6db",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "a900a0f8-ee5f-41ea-b968-60cf1ee40404",
+    "rating_tier": "positive",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "a27c7f2d-7bd5-482c-a167-d785570c63a3",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "d5386b51-32ac-4e4c-840f-3decf02462cc",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "cd112324-6adf-4205-a62c-69997561b7a0",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "d5992e05-517b-4b3e-8c68-3274b3427552",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "4bfc7219-3c49-4730-9639-ceea44eeed6a",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "f32341d6-31cc-4d1e-b48e-5c59ab13c1c5",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "eef4204f-ffb4-4e0c-a7e5-4cf7e92f0b73",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "a05cfb50-78c5-4188-9d16-367425c7da30",
+    "rating_tier": "neutral",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_neutral",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "31cfcc61-6b72-4aab-8438-53ce417a1c8e",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "141014de-f82b-49b0-87a6-222ce1b26a15",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "01fd621e-6c5d-47ac-a40a-c81d75248c01",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "abc7ea2e-2766-4e26-808a-95e066f9577c",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "6a041486-38f0-4a0f-a707-4c6683af11c6",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "c649aa50-f8f3-477f-9889-91a2f17dc4a4",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "3ec59f9d-1ae3-496f-ae4b-eaa5d445cf98",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "d255cce2-a1bc-41d0-84d3-4e2bf38cda36",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "3f290081-461b-49b3-844d-1a9ccc49183f",
+    "rating_tier": "positive",
+    "app_version": "26.11.4",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "73b95002-bc3c-468a-a107-567fbc723dac",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "3e39ecbf-e524-494b-add1-66ce9a1e41fe",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "28018bd6-f213-4d34-a1f5-89b3152a7e69",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "c6fa9d04-31ce-4568-ad63-2c8d33910792",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "03ba834f-6a55-4d9b-91fe-3c9f57f92c77",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "f9fe239c-2ff4-4972-a61f-34920bd0b1a3",
+    "rating_tier": "negative",
+    "app_version": "26.11.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "a8fcbb2d-ec1e-47f3-a06c-69bbc6721e42",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "53b88789-2be3-43f6-ad31-a63091f4bf8c",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "1620b28d-f4f7-40ee-85fc-a8cd50166441",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "eef60c25-f72c-4527-bc1f-f73b6723f9d4",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "e77b781e-5994-4525-8b52-869c610908ab",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "3fcfc1e1-1399-4289-8f8b-a057abdfa9ce",
+    "rating_tier": "positive",
+    "app_version": "26.11.4",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "0628d86d-a41c-40eb-bd52-ca140c2f7fbb",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "fe51f266-d383-43bd-998a-9ae14cf7bfce",
+    "rating_tier": "neutral",
+    "app_version": "",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "4b311eca-9e67-4fec-9f52-76e67e43c821",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "1b569db9-8bfc-4737-ba45-84401549fdb2",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "54e62558-d748-41e1-8c59-7d0203b617fa",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "2ad07cb2-ef13-42e5-ab59-5b502abe9ff5",
+    "rating_tier": "neutral",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_neutral",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "475f001f-4dd1-49a8-8fa9-dfd0a63ef656",
+    "rating_tier": "negative",
+    "app_version": "26.11.1",
+    "inferred_segment": "premium_gourmet_shopper",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "696c19dc-36eb-46e3-986b-f4e0460505f7",
+    "rating_tier": "negative",
+    "app_version": "24.10.5",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "20bc5c49-d8c8-40dd-a98e-8e5f2e689936",
+    "rating_tier": "positive",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "18db8881-32b2-4dcb-9cf1-05901165c6e8",
+    "rating_tier": "positive",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "a11298b0-68d8-4afe-a4e0-948663efc83e",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "04e26e01-e572-4775-b627-090b2f8bc945",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "df72218e-ffe3-4e24-b2bc-8b34ac94c474",
+    "rating_tier": "positive",
+    "app_version": "26.11.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "b7141cb6-61ce-457b-b083-54b8210e53ec",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "fce68baa-d4a2-455a-9517-526124f6a56d",
+    "rating_tier": "positive",
+    "app_version": "26.11.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "8864f9b2-6cf6-46d1-8942-f89fbb91d586",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "0fc07ad9-c1b9-4d7b-a83a-35272b6717ea",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "impulse_snaker_night_owl",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "9d1e5064-87df-4232-9257-7d2df7c9476c",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "53358396-2136-4c0d-bb67-a94b928ddf04",
+    "rating_tier": "positive",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "755108dd-e61f-4d59-9051-67a06ccfe9e0",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "a1e37bab-c61b-4b92-a242-bbe36248aa70",
+    "rating_tier": "positive",
+    "app_version": "26.10.4",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "1fdf8e1b-a24a-4da2-b050-c5af71254704",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "4fe4707e-4688-49ae-aa2a-05658d8dad85",
+    "rating_tier": "negative",
+    "app_version": "26.5.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "6fcce16c-c64b-48ff-b2f0-ef96c8ca6e7a",
+    "rating_tier": "neutral",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_neutral",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "78fd90c4-6b46-4282-97ba-87fbcb18da88",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "344df520-5439-4d56-9934-7183a210a8d0",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "b7b686aa-c13d-4247-b77e-3cef6db89ce7",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "296e2d38-7e8e-4844-baf7-e0d1978863a3",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "d82d8efa-ff3e-4502-ac5e-c4ed7cc30f1a",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "af624cb9-f3c4-42f4-b51a-922a28d12ff5",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "17bdd88b-39d9-4900-9384-755cfc71a5e9",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "6b8ef7b7-ea3c-4a75-a9ab-07d62a1c0d41",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "ee647f02-5dbb-478b-95f6-538b1e7addb1",
+    "rating_tier": "negative",
+    "app_version": "26.11.2",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "4303e516-9123-4f72-a767-1e356112e3a5",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "56650ac4-bf51-4568-9058-b38a27271c7e",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "163edd08-965a-4088-9ad6-3f6227dd88bb",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "e01de425-5020-4629-8b7a-2058f1e42a5c",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "d9ea3662-3184-457d-b5bb-1446b4169163",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "414ef145-60b4-4243-8fd1-e1dbcb101536",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "71458646-625a-4ed4-bfe0-3bdec94fa768",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "ae254115-d709-432f-84b3-877edfa733a7",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "9a42a378-ae33-4311-a920-a033d461d47b",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "6515ce02-d687-4680-aa54-da9acc4525fd",
+    "rating_tier": "positive",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "7feba367-1ab1-417d-82d8-3540a8c5d650",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "0ed8fa4b-100d-40d4-9af2-bb02ceff8704",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "487a194b-7197-48cb-9ac4-b0c2da2d59b0",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "0710a35b-101d-40d0-8aca-4fc871880ecc",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "47083a11-e761-4c29-bcf2-8131ad91378e",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "4e768e0f-c31f-4b11-ac1c-421cffc4141f",
+    "rating_tier": "positive",
+    "app_version": "26.9.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "8257cd2b-4fc1-4e1b-8bb7-5673a02e9b69",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "c30a6e2e-e093-433d-882d-ddd62a474601",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "d1cc86fd-2d65-47ee-bc3c-f5f134b39c37",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "28752015-6215-4231-a289-19e26b3988ec",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "d7288adc-fedf-4a9e-9582-c71c2224f398",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "079033b0-2400-4dd3-bedd-97589b045d03",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "71426541-28e9-4ad8-919a-c7a2a8f3d1bf",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "9df1fab0-a9c2-4bb9-a72c-9ee76068f96d",
+    "rating_tier": "neutral",
+    "app_version": "",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "6e047ad6-d4ea-4301-9c89-9faff8f65aee",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "40f8b0f4-6037-4dd4-bcaf-6a1505ed3c59",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "3043980b-a830-410a-a483-f40fab4336a5",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "20270d3f-ec1f-49b7-8710-c9f616d044cb",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "b5267bcd-3c41-4dbf-be78-f04790f47c54",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "f48b7d50-5af0-414e-80e7-1f9cc63f9648",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "cb76c972-cd69-4737-8df3-89e4556700e4",
+    "rating_tier": "negative",
+    "app_version": "26.11.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "b1449ebf-a016-47c9-b689-0e5f81ac426c",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "4e4a4fe8-851f-4d5b-9ffb-fde0b50b5bc3",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "b1aa87ff-9abd-4765-91f9-5ac0d9eef992",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "2d2c3bdc-91aa-43ed-aaab-62473a07f641",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "622ed4fd-e62e-4ed1-8265-697a776e68df",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "70a2e225-8e16-48b7-9978-b06821094498",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "f3dc7b3a-af03-4e43-907d-6c4c03ac109d",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "4ce0b200-fa41-4184-871a-61361a9ba059",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "18f7d425-b8f8-4117-961c-85612f536ceb",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "431d5edc-c54e-4f38-b900-0a2183a995d2",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "96f0548a-5fb4-435a-85df-70da8c9f6f29",
+    "rating_tier": "positive",
+    "app_version": "26.10.2",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "38ee3618-c5da-4a42-b39d-03577b0ddd0a",
+    "rating_tier": "neutral",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_neutral",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "f1e96308-f015-4772-b00e-8767003c9966",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "premium_gourmet_shopper",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "25d8265d-46df-41c9-9129-9f65779ed23f",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "878d02b1-3b8e-4841-959d-6d5b10f9639c",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "aed3770d-28a4-4671-8ac7-ef105f62f18e",
+    "rating_tier": "neutral",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_neutral",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "0990e4a4-f184-4f94-a1af-c78e5fc38033",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "8f0ce52a-008d-4f29-ad07-b69fd33331f5",
+    "rating_tier": "neutral",
+    "app_version": "26.12.2",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "7a9f6503-6b98-4c4e-8811-c225cb38109c",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "ef4df346-3aaf-4862-9abf-e6c0dfeb61ec",
+    "rating_tier": "neutral",
+    "app_version": "",
+    "inferred_segment": "general_shopper_neutral",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "08e8deba-b114-415e-b32f-57dd482951eb",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "impulse_snaker_night_owl",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "cb6eceb0-4696-4996-b657-20b728989da9",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "d4f3911d-4f7f-432f-83ba-c590759164f7",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "a6836241-312c-4a9d-9ba8-a50622403c04",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "190c25da-3e90-46fc-b1ed-34283f892581",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "fa60f7a3-e136-44bc-ab8a-9ec380add1e8",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "040e1f88-f282-4e19-859f-c54f219e1860",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "cbb13862-aec2-4317-abae-893f63da2265",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "10714e1c-a53c-44de-ae67-93a741939cb0",
+    "rating_tier": "negative",
+    "app_version": "26.10.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "38d47dab-c7f4-49fc-b055-9eaefabfaf21",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "15617735-e036-40c7-9e6f-38d457268bdc",
+    "rating_tier": "positive",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "bc532ee1-f4f0-42cc-8ad8-b70e66208664",
+    "rating_tier": "neutral",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_neutral",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "1bc85302-f696-4750-b048-7e03d07932d3",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "54b674ae-e1ec-4ca3-9a24-bc62fdb83b40",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "3dce544a-b81e-4fe1-8d57-a4deb7bf69bd",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "cf7fa796-f0b4-4956-acb8-0ed46f3d49d0",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "6da9a011-7235-4ce2-88b6-4c76325cb8a4",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "d6ece731-3129-4753-8498-2f29ea8fc99c",
+    "rating_tier": "neutral",
+    "app_version": "26.8.6",
+    "inferred_segment": "general_shopper_neutral",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "4c30437a-d905-421f-aca2-f73150007115",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "947962b3-16fd-4344-b9a0-884eb1ea3647",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "27b96a21-c9e8-44ac-bc38-19409bd2e7c6",
+    "rating_tier": "negative",
+    "app_version": "26.10.3",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "5629013a-c99f-45e4-b99a-31a01eb59f7e",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "f93e63e8-fda9-4fe2-8834-779561fe02cf",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "4f5da3f5-34d1-4a8e-99b6-c909facc9d99",
+    "rating_tier": "negative",
+    "app_version": "26.8.6",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "c68f47c6-67e8-4382-9b93-99bce57b90a8",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "7d65dabb-ac80-4c9e-9e77-8c0fc66002cb",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "habitual_trust_and_awareness_hesitant",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "9e92691d-c17e-4e6a-bb54-9f2376c20813",
+    "rating_tier": "negative",
+    "app_version": "26.12.3",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "9bb697ea-b459-4f03-bc3c-3c59d70f9c1c",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "impulse_snaker_night_owl",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "39673da8-3773-40ba-8329-3ea142fb61df",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "eaa2f894-2132-4de3-8540-5e14d02178ff",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "9d7ba693-0bc6-48dc-b875-5b7f8389bbfd",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "dc2d445e-f8e6-495f-aec2-d3d3331c5b8a",
+    "rating_tier": "negative",
+    "app_version": "26.12.3",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "c3f1e3ae-0b92-4ec1-b217-a33c4d6dd0ec",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "cdd21b97-326e-4bd6-a5de-042eab294998",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "d58e959c-40d5-4e47-9e16-52eabc3b9b0c",
+    "rating_tier": "neutral",
+    "app_version": "26.8.7",
+    "inferred_segment": "general_shopper_neutral",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "9465ca59-7be1-4899-9781-d682ba77dca6",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "premium_gourmet_shopper",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "1a6f4c97-e3f5-4f6d-b82a-eea30c8d32bb",
+    "rating_tier": "negative",
+    "app_version": "26.12.3",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "fa383267-2f7b-4525-89d1-a4437b001d2b",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "premium_gourmet_shopper",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "25774ce4-3104-4f9c-93a7-686fda3a720a",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "35fb3b1c-ffcb-4595-bdde-d5d6efe37b28",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "431e00d2-46f5-432a-8706-e9d37bf089b2",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "f2e01dff-1049-498c-816b-27239093993f",
+    "rating_tier": "negative",
+    "app_version": "26.12.1",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "0b579a8e-d3bd-4a27-8ae5-804c6801a099",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "7d4067d6-1cea-4368-aecc-5f5a79ddeae1",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "68d27e44-8e2f-4222-9f52-401cb99a393b",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "92fec8a1-8539-4509-8228-005279dc5d63",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "691b9944-65f9-479e-b023-a8390b60761f",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "a60dbc0c-5206-4625-8c0d-0b889598530f",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "9a6d629f-72e7-4e90-a37d-f68d4c7be0e8",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "fa4b8d95-008a-4e36-9aac-6fd574ed317e",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "f7577c81-e2e7-4e47-a5ba-15be196feb6a",
+    "rating_tier": "negative",
+    "app_version": "26.10.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "f7b57d46-94b6-4a4e-bcf0-ed45a05fa792",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "b0150d97-be70-4d55-b3f0-7a4b9f20a1ee",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "22e1534a-ad89-4b04-9a50-5aef131ecdd5",
+    "rating_tier": "neutral",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_neutral",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "d830d72f-306e-430e-9799-0c21014add0d",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "5509bfc7-1133-4a9b-9c81-80540814e75d",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "ed1e13df-0d78-400c-9c64-94f6a6c0b193",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "e9bbe8f8-b538-48f9-959e-851aeead41de",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "343b6097-96b9-4ef9-9c93-cd8fe38f895d",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "b0602676-e2e7-404c-bd4d-d6fdb4ab2d74",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "12f75d3a-9a91-40aa-a6d6-0b1db2b378fd",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "77101368-d2d5-40bd-87e3-9475dbae43bf",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "premium_gourmet_shopper",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "304177ff-7c55-4c79-89bc-ac58df9949b5",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "b00fb4ab-81a1-4aa9-be0e-a765e3e0091e",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "89ba0d7e-8cd2-47e4-b3a2-a6dd2be7ba9a",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "eac798db-478a-4435-81c1-1fb8c7ad8a96",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "53134282-fc44-4457-81ed-3098aa301037",
+    "rating_tier": "positive",
+    "app_version": "",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "fb324656-c3f9-4606-9075-baef5f1faf79",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "9bcc205b-bdd0-426f-b901-93d388ba3905",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "0cb6845f-30ad-42ca-bd42-736960623192",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "hesitant_multi_platformer",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "3e88aae8-921c-4aa7-a4e5-71ee7d434737",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "d770824e-c0f8-45ca-903e-31c5e0e455cc",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "e7ef65c9-3cca-4014-84bd-8f65f93d0fc7",
+    "rating_tier": "positive",
+    "app_version": "",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "31dcd6c8-6d42-40bb-8744-c14409031b05",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "6df4eab4-7f66-40a2-9d79-7b1ee0e6cbe5",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "652aa536-ff9e-4591-bfec-ed0b38940094",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "ce300efc-e342-4ef4-b049-925eef03b213",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "02b90d23-8fcb-4a3b-be25-7ff46f88ede3",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "4f84fc51-c39b-4801-ac7d-bb8c3df3ac76",
+    "rating_tier": "neutral",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_neutral",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "1f7220b6-73e5-46a6-98cb-b0a29dc3e0de",
+    "rating_tier": "positive",
+    "app_version": "26.6.4",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "e1210df6-27cb-481e-9304-5b0701284d62",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "028db666-454c-4a03-becd-3dd3ff825106",
+    "rating_tier": "negative",
+    "app_version": "26.12.3",
+    "inferred_segment": "impulse_snaker_night_owl",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "e3e6bac5-6db6-448a-a67a-09ca97a385b2",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "ad3ea0c2-15c9-46a5-9177-c4b7a6ae92f8",
+    "rating_tier": "positive",
+    "app_version": "26.12.3",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "57e47836-a3dc-4640-8845-fd289b6a3937",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "c9f46935-706a-439b-9502-f58e03e6423d",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_positive",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "88fff746-4654-40cb-831c-2ccf3d303759",
+    "rating_tier": "negative",
+    "app_version": "26.11.4",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "cf2f1785-5e97-4f9f-95b3-f3dc5c52a869",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "9e5d53f8-f564-4b51-9d5c-db1bf922399a",
+    "rating_tier": "positive",
+    "app_version": "26.12.2",
+    "inferred_segment": "household_replenisher",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "b17ab890-306f-4398-8507-bc7bb05b038c",
+    "rating_tier": "negative",
+    "app_version": "",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "1810d62a-ee73-4ef4-98d6-36fb77a1014d",
+    "rating_tier": "negative",
+    "app_version": "26.12.2",
+    "inferred_segment": "general_shopper_negative",
+    "inferred": true,
+    "confidence": "heuristic"
+  },
+  {
+    "review_id": "b6e373e8-b461-4abb-a29d-289fe730c1e2",
+    "rating_tier": "positive",
+    "app_version": "26.12.3",
+    "inferred_segment": "general_shopper_positive",
     "inferred": true,
     "confidence": "heuristic"
   },
